@@ -50,4 +50,6 @@ Price = f(size, bedrooms, age)
 
 ### 1️⃣ Clone the repository
 ```bash
+git clone https://github.com/ChinnuChinchu/House-Price-Prediction_Simple_dataset.git
+
 
